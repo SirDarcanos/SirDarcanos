@@ -1,45 +1,22 @@
-<h1 align="center">Hi, I'm Nico 👋</h1>
-<p align="center">
-  <a href="https://nicolamustone.blog"><img src="https://readme-typing-svg.demolab.com?font=&duration=3000&pause=1000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=435&lines=Support+Lead+%40+Automattic;Writer+%40+nicolamustone.blog;Python%2FPHP+programmer;Leader.+Writer.+Builder." alt="Typing SVG" /></a>
-</p>
-<p align="center">
-  <a href="https://buthonestly.io/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Blog-8440dd.svg?&style=for-the-badge&logo=wordpress&logoColor=white" /></a>
-  <a href="https://bsky.app/profile/nicolamustone.bsky.social" target="_blank"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-1185FE.svg?&style=for-the-badge&logo=bluesky&logoColor=white" /></a>
-  <a href="https://mastodon.social/@nicolamustone" target="_blank"><img alt="Mastodon" src="https://img.shields.io/badge/Mastodon-6364FF.svg?&style=for-the-badge&logo=bluesky&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/nicolamustone/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/intent/follow?screen_name=nicolamustone&tw_p=followbutton" target="_blank"><img alt="Follow on X" src="https://img.shields.io/badge/Follow_on_X-ffffff.svg?&style=for-the-badge&logo=x&logoColor=black" /></a>
+# Hi, I'm Nico 👋
+
+<p>
+  <a href="https://buthonestly.io/" target="_blank"><img alt="Blog" src="https://img.shields.io/badge/Blog-8440dd?style=flat-square&logo=wordpress&logoColor=white" /></a>
+  <a href="https://bsky.app/profile/nicolamustone.bsky.social" target="_blank"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-1185FE?style=flat-square&logo=bluesky&logoColor=white" /></a>
+  <a href="https://indieweb.social/@nicolamustone" target="_blank"><img alt="Mastodon" src="https://img.shields.io/badge/Mastodon-6364FF?style=flat-square&logo=mastodon&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nicolamustone/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/intent/follow?screen_name=nicolamustone&tw_p=followbutton" target="_blank"><img alt="Follow on X" src="https://img.shields.io/badge/Follow_on_X-ffffff?style=flat-square&logo=x&logoColor=black" /></a>
 </p>
 
 ---
 
-I’ve spent years at the intersection of **technology, communication, and leadership**, learning how clarity and good systems make both people and products stronger.  
-Here on GitHub, I explore the practical side of tech — building small tools, writing automation scripts, and analyzing data that helps teams and users succeed.
+I [lead](https://automattic.com), [write](https://buthonestly.io), [build](https://nicolamustone.com), and actually ship things — Support Lead at Automattic by day, maker of small, sharp, occasionally silly things the rest of the time.
 
-### What Drives My Work
-I like understanding how things work — whether it’s a product, a process, or a team.  
-That curiosity turns into building: small tools, clear systems, and ways to make work feel lighter.  
-I’m especially interested in where **technology and leadership** meet — how clarity, automation, and writing can help people do better work together.
+GitHub is where the building part happens: small tools, automation scripts, and the occasional data project.
 
+### What I'm writing
 
-### Tech I Use
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img alt="NVIDIA" src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woo&logoColor=white" />
-  <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-ffffff?style=for-the-badge&logo=openai&logoColor=black" />
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-### My Writing
-I write [short essays about **leadership, programming, and the web**](https://buthonestly.io) on BUT. Honestly — focused on real work, not hype.
+Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programming, and the web. The real work, not the hype.
 
 #### 🧠 Programming
 <ul>
@@ -56,11 +33,15 @@ I write [short essays about **leadership, programming, and the web**](https://bu
 <!-- WEB:START --><li><em> 2026-04-08</em> <a href='https://buthonestly.io/how-to-build-a-github-profile-readme-that-feels-like-you/'>How to Build a GitHub Profile README That Feels Like You</a></li><li><em> 2026-03-02</em> <a href='https://buthonestly.io/wordpress-site-performance-vs-desig/'>Design vs. Performance: Balance for Your WordPress Site</a></li><li><em> 2025-12-07</em> <a href='https://buthonestly.io/10-types-of-websites/'>10 Types of Websites and What I’d Use to Build Them</a></li><!-- WEB:END -->
 </ul>
 
+#### 👀 Observations
+<ul>
+<!-- OBSERVATIONS:START --><li><em> 2026-07-02</em> <a href='https://buthonestly.io/buildings-never-were/'>The Buildings That Never Were</a></li><li><em> 2026-06-23</em> <a href='https://buthonestly.io/when-ai-stops-being-a-tool/'>When AI Stops Being a Tool</a></li><li><em> 2026-02-18</em> <a href='https://buthonestly.io/choosing-what-to-play/'>Using AI To Choose What To Play With ADHD</a></li><!-- OBSERVATIONS:END -->
+</ul>
+
 ---
 
 ### Outside of work
-When I’m not working, I’m probably:  
-- Running long-form *Dungeons & Dragons* campaigns
-- Writing new essays on [buthonestly.io](https://buthonestly.io)
-- Coding on some project that will likely become public
-- Or playing games (currently: *Dead by Daylight & Killing Floor 3*)
+
+Developer of [OpenFray](https://openfray.app), [shotlist](https://shotlist.dev), [Rollful.dev](https://rollful.dev), and [other things](https://github.com/SirDarcanos?tab=repositories) that may or may not go public.
+
+I play Dungeons & Dragons and video games in my free time.

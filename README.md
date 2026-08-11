@@ -20,7 +20,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 🧠 Programming
 <ul>
-<!-- PROGRAMMING:START --><li><em> 2026-08-04</em> <a href='https://buthonestly.io/what-is-a-gpu/'>What is a GPU and Why Does AI Need Them?</a></li><li><em> 2026-05-05</em> <a href='https://buthonestly.io/how-to-choose-a-software-license-for-your-next-project/'>How to Choose a Software License for Your Next Project</a></li><li><em> 2026-01-20</em> <a href='https://buthonestly.io/limits-of-machine-learning/'>AI Is Not an Oracle: The Limits of Machine Learning</a></li><!-- PROGRAMMING:END -->
+<!-- PROGRAMMING:START --><li><em> 2026-08-10</em> <a href='https://buthonestly.io/shotlist-automatic-annotated-screenshots/'>shotlist: Annotated Screenshots, Described as Data</a></li><li><em> 2026-08-04</em> <a href='https://buthonestly.io/what-is-a-gpu/'>What is a GPU and Why Does AI Need Them?</a></li><li><em> 2026-05-05</em> <a href='https://buthonestly.io/how-to-choose-a-software-license-for-your-next-project/'>How to Choose a Software License for Your Next Project</a></li><!-- PROGRAMMING:END -->
 </ul>
 
 #### 🧭 Leadership

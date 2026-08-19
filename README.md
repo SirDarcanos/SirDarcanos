@@ -30,7 +30,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 🌐 Web Tech
 <ul>
-<!-- WEB:START --><li><em> 2026-04-08</em> <a href='https://buthonestly.io/how-to-build-a-github-profile-readme-that-feels-like-you/'>How to Build a GitHub Profile README That Feels Like You</a></li><li><em> 2026-03-02</em> <a href='https://buthonestly.io/wordpress-site-performance-vs-desig/'>Design vs. Performance: Balance for Your WordPress Site</a></li><li><em> 2025-12-07</em> <a href='https://buthonestly.io/10-types-of-websites/'>10 Types of Websites and What I’d Use to Build Them</a></li><!-- WEB:END -->
+<!-- WEB:START --><li><em> 2026-08-18</em> <a href='https://buthonestly.io/wordpress-to-astro/'>The Block That Almost Did What I Wanted: WordPress to Astro</a></li><li><em> 2026-04-08</em> <a href='https://buthonestly.io/how-to-build-a-github-profile-readme-that-feels-like-you/'>How to Build a GitHub Profile README That Feels Like You</a></li><li><em> 2026-03-02</em> <a href='https://buthonestly.io/wordpress-site-performance-vs-desig/'>Design vs. Performance: Balance for Your WordPress Site</a></li><!-- WEB:END -->
 </ul>
 
 #### 👀 Observations

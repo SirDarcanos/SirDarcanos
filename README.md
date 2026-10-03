@@ -20,7 +20,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 🧠 Programming
 <ul>
-<!-- PROGRAMMING:START --><li><em> 2026-09-01</em> <a href='https://buthonestly.io/javascript-dice-roller/'>A JavaScript Dice Roller That Shows Its Work</a></li><li><em> 2026-08-10</em> <a href='https://buthonestly.io/shotlist-automatic-annotated-screenshots/'>shotlist: Annotated Screenshots, Described as Data</a></li><li><em> 2026-08-04</em> <a href='https://buthonestly.io/what-is-a-gpu/'>What is a GPU and Why Does AI Need Them?</a></li><!-- PROGRAMMING:END -->
+<!-- PROGRAMMING:START --><li><em> 2026-10-02</em> <a href='https://buthonestly.io/nimble-free-local-alternative-to-jev/'>Bespoke Nimble: A Free, Local Alternative to Jev</a></li><li><em> 2026-09-01</em> <a href='https://buthonestly.io/javascript-dice-roller/'>A JavaScript Dice Roller That Shows Its Work</a></li><li><em> 2026-08-10</em> <a href='https://buthonestly.io/shotlist-automatic-annotated-screenshots/'>shotlist: Annotated Screenshots, Described as Data</a></li><!-- PROGRAMMING:END -->
 </ul>
 
 #### 🧭 Leadership

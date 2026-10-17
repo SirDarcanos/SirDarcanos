@@ -35,7 +35,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 👀 Observations
 <ul>
-<!-- OBSERVATIONS:START --><li><em> 2026-07-02</em> <a href='https://buthonestly.io/buildings-never-were/'>The Buildings That Never Were</a></li><li><em> 2026-06-23</em> <a href='https://buthonestly.io/when-ai-stops-being-a-tool/'>When AI Stops Being a Tool</a></li><li><em> 2026-02-18</em> <a href='https://buthonestly.io/choosing-what-to-play/'>Using AI To Choose What To Play With ADHD</a></li><!-- OBSERVATIONS:END -->
+<!-- OBSERVATIONS:START --><li><em> 2026-10-16</em> <a href='https://buthonestly.io/what-if-wordpress-wasnt-gpl/'>What If WordPress Hadn&#39;t Been GPL?</a></li><li><em> 2026-07-02</em> <a href='https://buthonestly.io/buildings-never-were/'>The Buildings That Never Were</a></li><li><em> 2026-06-23</em> <a href='https://buthonestly.io/when-ai-stops-being-a-tool/'>When AI Stops Being a Tool</a></li><!-- OBSERVATIONS:END -->
 </ul>
 
 ---

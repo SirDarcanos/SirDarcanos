@@ -20,7 +20,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 🧠 Programming
 <ul>
-<!-- PROGRAMMING:START --><li><em> 2026-11-03</em> <a href='https://buthonestly.io/pi-coding-agent-setup/'>My Pi Coding Agent Setup: Extensions, Skills, and Models</a></li><li><em> 2026-10-02</em> <a href='https://buthonestly.io/nimble-free-local-alternative-to-jev/'>Bespoke Nimble: A Free, Local Alternative to Jev</a></li><li><em> 2026-09-01</em> <a href='https://buthonestly.io/javascript-dice-roller/'>A JavaScript Dice Roller That Shows Its Work</a></li><!-- PROGRAMMING:END -->
+<!-- PROGRAMMING:START --><li><em> 2026-11-17</em> <a href='https://buthonestly.io/1password-cli-setup/'>1Password CLI Setup: Environments, Agents, and GitHub Actions</a></li><li><em> 2026-11-03</em> <a href='https://buthonestly.io/pi-coding-agent-setup/'>My Pi Coding Agent Setup: Extensions, Skills, and Models</a></li><li><em> 2026-10-02</em> <a href='https://buthonestly.io/nimble-free-local-alternative-to-jev/'>Bespoke Nimble: A Free, Local Alternative to Jev</a></li><!-- PROGRAMMING:END -->
 </ul>
 
 #### 🧭 Leadership

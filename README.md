@@ -25,7 +25,7 @@ Short essays at [BUT. Honestly](https://buthonestly.io) on leadership, programmi
 
 #### 🧭 Leadership
 <ul>
-<!-- LEADERSHIP:START --><li><em> 2026-06-07</em> <a href='https://buthonestly.io/learning-care-without-feeling/'>Learning to Care Without Feeling It</a></li><li><em> 2026-01-02</em> <a href='https://buthonestly.io/team-building-activities-for-work/'>Team Building Activities That Upskill Without Forced Fun</a></li><li><em> 2025-12-19</em> <a href='https://buthonestly.io/time-off-for-leaders/'>Time Off for Leaders: Can You Really Step Away?</a></li><!-- LEADERSHIP:END -->
+<!-- LEADERSHIP:START --><li><em> 2026-12-01</em> <a href='https://buthonestly.io/leading-through-inquiry/'>Leading Through Inquiry</a></li><li><em> 2026-06-07</em> <a href='https://buthonestly.io/learning-care-without-feeling/'>Learning to Care Without Feeling It</a></li><li><em> 2026-01-02</em> <a href='https://buthonestly.io/team-building-activities-for-work/'>Team Building Activities That Upskill Without Forced Fun</a></li><!-- LEADERSHIP:END -->
 </ul>
 
 #### 🌐 Web Tech
